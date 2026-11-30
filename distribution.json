@@ -786,17 +786,17 @@
           }
         },
         {
-          "id": "churworld.mods:churrpg-colossus-client-0.13.0:1.0.0@jar",
-          "name": "churrpg-colossus-client-0.13.0",
+          "id": "churworld.mods:churrpg-colossus-client-0.15.0:1.0.0@jar",
+          "name": "churrpg-colossus-client-0.15.0",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churrpg-colossus-client-0.13.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8eec97f4a475878e6e2ef65fd3d074f4d9a0b802/files/mods/churrpg-colossus-client-0.13.0.jar",
-            "size": 18436104,
-            "MD5": "7d3db7a4d14f4015b4bf86692bd6a59e"
+            "path": "churrpg-colossus-client-0.15.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c1e08c056822ce1fa42989ee9d176740c7a7084d/files/mods/churrpg-colossus-client-0.15.0.jar",
+            "size": 19400574,
+            "MD5": "5b991cc0a7cc71425ff049e5936575eb"
           }
         },
         {
