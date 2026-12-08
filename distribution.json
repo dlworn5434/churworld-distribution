@@ -826,6 +826,20 @@
             "size": 745993,
             "MD5": "55bb40198749b6d8c25020056bc0d034"
           }
+        },
+        {
+          "id": "churworld.mods:churu-emotes-client-0.1.0:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu-emotes-client-0.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/384f3412ebb232651cca760a58db6c97e5216185/files/mods/churu-emotes-client-0.1.0.jar",
+            "size": 31920,
+            "MD5": "3ceef7d37b166b3fff96c15392cc7160"
+          }
         }
       ]
     }
