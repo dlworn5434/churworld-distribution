@@ -840,6 +840,20 @@
             "size": 37332,
             "MD5": "ef5cfcb1b2003e29669324b431b7abf1"
           }
+        },
+        {
+          "id": "churworld.mods:churuskyfield-0.1.1:1.0.0@jar",
+          "name": "churuskyfield-0.1.1",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churuskyfield-0.1.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/db11f0fd747577c2fe774f5fa0ca1bfdf29ae61f/files/mods/churuskyfield-0.1.1.jar",
+            "size": 1809172,
+            "MD5": "b0329d81fdf238e33b1f655f1b643089"
+          }
         }
       ]
     }
