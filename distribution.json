@@ -814,17 +814,17 @@
           }
         },
         {
-          "id": "churworld.mods:churuspawn-client-1.8.1:1.0.0@jar",
-          "name": "churuspawn-client-1.8.1",
+          "id": "churworld.mods:churuspawn-client-1.8.2:1.0.0@jar",
+          "name": "churuspawn-client-1.8.2",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuspawn-client-1.8.1.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/24848d15da26044e7e4df554b63fb8f7968ec847/files/mods/churuspawn-client-1.8.1.jar",
-            "size": 964107,
-            "MD5": "6a86c1936f034c6f264710ca608a4616"
+            "path": "churuspawn-client-1.8.2.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/091267fc25d3868cda401f43a74288076660e7b3/files/mods/churuspawn-client-1.8.2.jar",
+            "size": 965252,
+            "MD5": "549ff1fbd1ba651b6024f0ca4600a9e4"
           }
         },
         {
@@ -853,6 +853,20 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/64177f5edbf6dfceefb2bbee77638890bd0af504/files/mods/churuskyfield-0.2.0.jar",
             "size": 1854233,
             "MD5": "e871fe17be4e1ebddfad9ae07dcaf235"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-music-client-1.0.0:1.0.0@jar",
+          "name": "churu-music-client-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu-music-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/091267fc25d3868cda401f43a74288076660e7b3/files/mods/churu-music-client-1.0.0.jar",
+            "size": 7811398,
+            "MD5": "753aeb53d375cea372468e9cb7c54552"
           }
         }
       ]
