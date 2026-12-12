@@ -882,6 +882,20 @@
             "size": 1373120,
             "MD5": "47e369359c25e1a832017eebb5e7eb81"
           }
+        },
+        {
+          "id": "churworld.mods:churcodex-fabric-client-0.1.0:1.0.0@jar",
+          "name": "churcodex-fabric-client-0.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churcodex-fabric-client-0.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/7327dcbd2a0d8bd6a229b3cfddbdb2c383ab4482/files/mods/churcodex-fabric-client-0.1.0.jar",
+            "size": 136977,
+            "MD5": "36dc4ac4ae0ed4fcdc0aea371827a6a6"
+          }
         }
       ]
     }
