@@ -134,14 +134,14 @@
           }
         },
         {
-          "id": "churworld.mods:churkeys-fabric-client-0.1.7-cream:1.0.0@jar",
-          "name": "churkeys-fabric-client-0.1.7-cream",
+          "id": "churworld.mods:churkeys-fabric-client-0.1.8-cream:1.0.0@jar",
+          "name": "churkeys-fabric-client-0.1.8-cream",
           "type": "FabricMod",
           "artifact": {
-            "size": 3167247,
-            "MD5": "4cc5f88abfd9c82db87bb04f518515f8",
-            "path": "churkeys-fabric-client-0.1.7-cream.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/main/files/mods/churkeys-fabric-client-0.1.7-cream.jar"
+            "size": 118122,
+            "MD5": "1b2be43ffd555a8b62e801425a2182a9",
+            "path": "churkeys-fabric-client-0.1.8-cream.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churkeys-fabric-client-0.1.8-cream.jar"
           }
         },
         {
@@ -156,25 +156,25 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.42:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.42",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.43:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.43",
           "type": "FabricMod",
           "artifact": {
-            "size": 17488092,
-            "MD5": "b853a17c4e608edd7ea8ac80cb339468",
-            "path": "churumenu-fabric-client-0.1.42.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/277024003b3802804e97107cd9f14ce82de77aeb/files/mods/churumenu-fabric-client-0.1.42.jar"
+            "size": 11327853,
+            "MD5": "d643bd20d5ee05127fbdc0922e60eb6b",
+            "path": "churumenu-fabric-client-0.1.43.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churumenu-fabric-client-0.1.43.jar"
           }
         },
         {
-          "id": "churworld.mods:churunyangi-fabric-client-0.1.37:1.0.0@jar",
-          "name": "churunyangi-fabric-client-0.1.37",
+          "id": "churworld.mods:churunyangi-fabric-client-0.1.38:1.0.0@jar",
+          "name": "churunyangi-fabric-client-0.1.38",
           "type": "FabricMod",
           "artifact": {
-            "size": 11269575,
-            "MD5": "9438d6f20405d56c85cd37b619941ed1",
-            "path": "churunyangi-fabric-client-0.1.37.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b2fc9cdccb465608ccff1f3217fa7b74c67dac74/files/mods/churunyangi-fabric-client-0.1.37.jar"
+            "size": 5161893,
+            "MD5": "e7aab8f42ecee73b2e78bee136a999dd",
+            "path": "churunyangi-fabric-client-0.1.38.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churunyangi-fabric-client-0.1.38.jar"
           }
         },
         {
@@ -244,14 +244,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridcodi-fabric-client-0.1.25:1.0.0@jar",
-          "name": "hybridcodi-fabric-client-0.1.25",
+          "id": "churworld.mods:hybridcodi-fabric-client-0.1.26:1.0.0@jar",
+          "name": "hybridcodi-fabric-client-0.1.26",
           "type": "FabricMod",
           "artifact": {
-            "size": 13821235,
-            "MD5": "c3e07a6f4cba79162c9dc7ac6e045e9b",
-            "path": "hybridcodi-fabric-client-0.1.25.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/1273551678a11152e6fe3f8d9bf73d1fb13b0230/files/mods/hybridcodi-fabric-client-0.1.25.jar"
+            "size": 10772097,
+            "MD5": "e4309847623fecd2cca357cbe4de4dcc",
+            "path": "hybridcodi-fabric-client-0.1.26.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/hybridcodi-fabric-client-0.1.26.jar"
           }
         },
         {
@@ -266,14 +266,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridhud-fabric-client-1.2.37:1.0.0@jar",
-          "name": "Hybrid HUD 1.2.37",
+          "id": "churworld.mods:hybridhud-fabric-client-1.2.38:1.0.0@jar",
+          "name": "hybridhud-fabric-client-1.2.38",
           "type": "FabricMod",
           "artifact": {
-            "size": 3976307,
-            "MD5": "1e555878003f1a396cbce5fc17d728f0",
-            "path": "hybridhud-fabric-client-1.2.37.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/5fd9c3e6246390bb11a0fcbcb95787812baa9603/files/mods/hybridhud-fabric-client-1.2.37.jar"
+            "size": 927153,
+            "MD5": "3bf4a7808a6db65831d4dc1f4f41bd49",
+            "path": "hybridhud-fabric-client-1.2.38.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/hybridhud-fabric-client-1.2.38.jar"
           }
         },
         {
@@ -299,14 +299,14 @@
           }
         },
         {
-          "id": "churworld.mods:lifecore-fishing-client-0.2.65:1.0.0@jar",
-          "name": "LifeCore Client 0.2.65",
+          "id": "churworld.mods:lifecore-fishing-client-0.2.66:1.0.0@jar",
+          "name": "lifecore-fishing-client-0.2.66",
           "type": "FabricMod",
           "artifact": {
-            "size": 29834807,
-            "MD5": "2ce1f9548ad64843c009dbf028fcf586",
-            "path": "lifecore-fishing-client-0.2.65.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/39c88b3321600d2da2d7e94f129e27ac9e12c861/files/mods/lifecore-fishing-client-0.2.65.jar"
+            "size": 26785624,
+            "MD5": "4a3ffd97212b4f18f919e68ea19d62d7",
+            "path": "lifecore-fishing-client-0.2.66.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/lifecore-fishing-client-0.2.66.jar"
           }
         },
         {
@@ -460,17 +460,6 @@
             "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
             "path": "shaderpacks/BSL_v10.1.8.zip",
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/main/files/shaderpacks/BSL_v10.1.8.zip"
-          }
-        },
-        {
-          "id": "shaderpacks_ComplementaryReimagined_r5.9.3.zip",
-          "name": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
-          "type": "File",
-          "artifact": {
-            "size": 553397,
-            "MD5": "54cd249cd1e95a4e19f0ea2cb4369e71",
-            "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/main/files/shaderpacks/ComplementaryReimagined_r5.9.3.zip"
           }
         },
         {
@@ -694,42 +683,42 @@
           }
         },
         {
-          "id": "churworld.mods:churguard-0.1.10:1.0.0@jar",
-          "name": "ChurGuard - administrator reports",
+          "id": "churworld.mods:churguard-0.1.11:1.0.0@jar",
+          "name": "churguard-0.1.11",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churguard-0.1.10.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/68aaecd548161f415bbacb74c1f28b4e9421bdc0/files/mods/churguard-0.1.10.jar",
-            "size": 91159,
-            "MD5": "7b72052e556793e3a89a6058b14109f9"
+            "path": "churguard-0.1.11.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churguard-0.1.11.jar",
+            "size": 97628,
+            "MD5": "b3a5074160f67a8dba0dc1453048d2d0"
           }
         },
         {
-          "id": "churworld.mods:churmarble-fabric-client-0.6.23:1.0.0@jar",
-          "name": "churmarble-fabric-client-0.6.23",
+          "id": "churworld.mods:churmarble-fabric-client-0.6.24:1.0.0@jar",
+          "name": "churmarble-fabric-client-0.6.24",
           "type": "FabricMod",
           "artifact": {
-            "path": "churmarble-fabric-client-0.6.23.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f4985d6da49ce13abf77eb8087fadd52729df6b8/files/mods/churmarble-fabric-client-0.6.23.jar",
-            "size": 28688039,
-            "MD5": "c41cd996d43ba96d12e693526c38ce5b"
+            "path": "churmarble-fabric-client-0.6.24.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churmarble-fabric-client-0.6.24.jar",
+            "size": 25638757,
+            "MD5": "400795304beac450b2089607b1e2986f"
           }
         },
         {
-          "id": "churworld.mods:churharbor-client-0.2.36:1.0.0@jar",
-          "name": "churharbor-client-0.2.36",
+          "id": "churworld.mods:churharbor-client-0.2.37:1.0.0@jar",
+          "name": "churharbor-client-0.2.37",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churharbor-client-0.2.36.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/dc41ab5fc98a2a7366fe0224e6398c8124e132c9/files/mods/churharbor-client-0.2.36.jar",
-            "size": 10701777,
-            "MD5": "1aa60e949628c201cf300d899e515b4d"
+            "path": "churharbor-client-0.2.37.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churharbor-client-0.2.37.jar",
+            "size": 7652660,
+            "MD5": "9b1f4a540b0d00684fb91f0cb8d2398e"
           }
         },
         {
@@ -761,17 +750,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-instruments-client-0.1.8:1.0.0@jar",
-          "name": "churu-instruments-client-0.1.8",
+          "id": "churworld.mods:churu-instruments-client-0.1.9:1.0.0@jar",
+          "name": "churu-instruments-client-0.1.9",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-instruments-client-0.1.8.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f0811d88b2192cf4aa1e62f2d95fa45575b16044/files/mods/churu-instruments-client-0.1.8.jar",
-            "size": 33918183,
-            "MD5": "4576ab968e35baf214a97e54efeac679"
+            "path": "churu-instruments-client-0.1.9.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-instruments-client-0.1.9.jar",
+            "size": 373894,
+            "MD5": "2c70f1873d096345e4f4abdb6d5fd05f"
           }
         },
         {
@@ -786,17 +775,17 @@
           }
         },
         {
-          "id": "churworld.mods:churrpg-colossus-client-0.23.0:1.0.0@jar",
-          "name": "churrpg-colossus-client-0.23.0",
+          "id": "churworld.mods:churrpg-colossus-client-0.23.1:1.0.0@jar",
+          "name": "churrpg-colossus-client-0.23.1",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churrpg-colossus-client-0.23.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/4d74f73f714c68840c4ca2946edb656715411d58/files/mods/churrpg-colossus-client-0.23.0.jar",
-            "size": 21843064,
-            "MD5": "fe79c940d46f40c28fae595286b97f7e"
+            "path": "churrpg-colossus-client-0.23.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churrpg-colossus-client-0.23.1.jar",
+            "size": 18793960,
+            "MD5": "b0c5c6c10e4179242e8ae8e6d5165a65"
           }
         },
         {
@@ -828,17 +817,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-emotes-client-0.1.6:1.0.0@jar",
-          "name": "churu-emotes-client-0.1.6",
+          "id": "churworld.mods:churu-emotes-client-0.1.7:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.7",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-emotes-client-0.1.6.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/323768c8080057241fe0aaac34cba225951a8818/files/mods/churu-emotes-client-0.1.6.jar",
-            "size": 132465,
-            "MD5": "9e00e7d4ff351c14f187ed7b45b9eac6"
+            "path": "churu-emotes-client-0.1.7.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-emotes-client-0.1.7.jar",
+            "size": 132521,
+            "MD5": "a32740b9a978483ab952b7b6d5f1f383"
           }
         },
         {
@@ -895,6 +884,45 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/7327dcbd2a0d8bd6a229b3cfddbdb2c383ab4482/files/mods/churcodex-fabric-client-0.1.0.jar",
             "size": 136977,
             "MD5": "36dc4ac4ae0ed4fcdc0aea371827a6a6"
+          }
+        },
+        {
+          "id": "churworld.mods:churworld-pack-retirement-1.0.0:1.0.0@jar",
+          "name": "churworld-pack-retirement-1.0.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churworld-pack-retirement-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churworld-pack-retirement-1.0.0.jar",
+            "size": 3694,
+            "MD5": "c373231ee354daf9284db452e163ab09"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-common-fonts-1.0.0:1.0.0@jar",
+          "name": "churu-common-fonts-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu-common-fonts-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-common-fonts-1.0.0.jar",
+            "size": 6095189,
+            "MD5": "2ae3456bcccc45f0e12f8687a9a87618"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-instrument-bank-1.0.0:1.0.0@jar",
+          "name": "churu-instrument-bank-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu-instrument-bank-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-instrument-bank-1.0.0.jar",
+            "size": 33544648,
+            "MD5": "c40f1aee378a1879bfeb3f3367f1a67b"
           }
         }
       ]
