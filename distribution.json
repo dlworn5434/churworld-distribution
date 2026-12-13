@@ -719,17 +719,17 @@
           }
         },
         {
-          "id": "churworld.mods:churharbor-client-0.2.33:1.0.0@jar",
-          "name": "churharbor-client-0.2.33",
+          "id": "churworld.mods:churharbor-client-0.2.34:1.0.0@jar",
+          "name": "churharbor-client-0.2.34",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churharbor-client-0.2.33.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/709e962040ea306a8e9fd1f037ce6c851d873235/files/mods/churharbor-client-0.2.33.jar",
-            "size": 10017770,
-            "MD5": "0f7b05002aad3eca0a0b7e4c3397748b"
+            "path": "churharbor-client-0.2.34.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/6ef460e4c136696da69924d2a189476039b8c38a/files/mods/churharbor-client-0.2.34.jar",
+            "size": 10062510,
+            "MD5": "52ba453b82673d7ee5ffab6b2d0e2468"
           }
         },
         {
@@ -775,14 +775,14 @@
           }
         },
         {
-          "id": "churworld.mods:churworkshop-client-1.0.4:1.0.0@jar",
-          "name": "churworkshop-client-1.0.4",
+          "id": "churworld.mods:churworkshop-client-1.0.6:1.0.0@jar",
+          "name": "churworkshop-client-1.0.6",
           "type": "FabricMod",
           "artifact": {
-            "path": "churworkshop-client-1.0.4.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c21b85e9bec5d7978df1d91dc6daf178c726aed8/files/mods/churworkshop-client-1.0.4.jar",
-            "size": 181070,
-            "MD5": "412c44701d0d5ff1347065276172d673"
+            "path": "churworkshop-client-1.0.6.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/6ef460e4c136696da69924d2a189476039b8c38a/files/mods/churworkshop-client-1.0.6.jar",
+            "size": 182015,
+            "MD5": "947e8b3edc07a44735e6e2c042907894"
           }
         },
         {
