@@ -817,17 +817,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-emotes-client-0.1.7:1.0.0@jar",
-          "name": "churu-emotes-client-0.1.7",
+          "id": "churworld.mods:churu-emotes-client-0.1.17:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.17",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-emotes-client-0.1.7.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-emotes-client-0.1.7.jar",
-            "size": 132521,
-            "MD5": "a32740b9a978483ab952b7b6d5f1f383"
+            "path": "churu-emotes-client-0.1.17.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ee11e7e2e18430235cd8b373df85c1e3f308cd43/files/mods/churu-emotes-client-0.1.17.jar",
+            "size": 1750411,
+            "MD5": "4104be99999236c306e268fee24740f6"
           }
         },
         {
