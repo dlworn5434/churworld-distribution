@@ -156,14 +156,14 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.45:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.45",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.46:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.46",
           "type": "FabricMod",
           "artifact": {
-            "size": 11882466,
-            "MD5": "cb502e2f56a9f64b7a52e30dfac50371",
-            "path": "churumenu-fabric-client-0.1.45.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b77abf8ade5e231dd38bacec2a5c11f6075e3e7c/files/mods/churumenu-fabric-client-0.1.45.jar"
+            "size": 12082878,
+            "MD5": "e2a374a2fe4e26632532b497f08a070d",
+            "path": "churumenu-fabric-client-0.1.46.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c36cbcab74c072cda697f1e8f2b179375e829d86/files/mods/churumenu-fabric-client-0.1.46.jar"
           }
         },
         {
@@ -803,17 +803,17 @@
           }
         },
         {
-          "id": "churworld.mods:churuspawn-client-1.8.26:1.0.0@jar",
-          "name": "churuspawn-client-1.8.26",
+          "id": "churworld.mods:churuspawn-client-1.8.27:1.0.0@jar",
+          "name": "churuspawn-client-1.8.27",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuspawn-client-1.8.26.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0c8e02e2492b9e08d491c9c471fe418259b6d51b/files/mods/churuspawn-client-1.8.26.jar",
-            "size": 5680318,
-            "MD5": "885163d2aebc1d2bdff380eff950dbed"
+            "path": "churuspawn-client-1.8.27.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c36cbcab74c072cda697f1e8f2b179375e829d86/files/mods/churuspawn-client-1.8.27.jar",
+            "size": 5975070,
+            "MD5": "9e0bd6de787761bd7fd48ee484f4be66"
           }
         },
         {
