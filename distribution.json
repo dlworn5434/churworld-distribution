@@ -926,17 +926,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-town-growth-client-0.1.0:1.0.0@jar",
-          "name": "churu-town-growth-client-0.1.0",
+          "id": "churworld.mods:churu-town-growth-client-0.1.1:1.0.0@jar",
+          "name": "churu-town-growth-client-0.1.1",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-town-growth-client-0.1.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b946f391c0c6659a0d2935f8d1e5b074058bdb0d/files/mods/churu-town-growth-client-0.1.0.jar",
-            "size": 89900,
-            "MD5": "07d1e46a85c665a5d83b06d11c5b83bc"
+            "path": "churu-town-growth-client-0.1.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/2aeccdd083e8e1e2153319a560fa48a8415dfcfa/files/mods/churu-town-growth-client-0.1.1.jar",
+            "size": 89723,
+            "MD5": "fc8849b4149e0b1085b165fefaa3f3f6"
           }
         }
       ]
