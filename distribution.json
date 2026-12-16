@@ -156,14 +156,14 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.44:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.44",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.45:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.45",
           "type": "FabricMod",
           "artifact": {
-            "size": 11739629,
-            "MD5": "3feb9e302afaa81a5b103c400c4df230",
-            "path": "churumenu-fabric-client-0.1.44.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/854e72db0cb07924ad8defe277605aed3fd11fc3/files/mods/churumenu-fabric-client-0.1.44.jar"
+            "size": 11882466,
+            "MD5": "cb502e2f56a9f64b7a52e30dfac50371",
+            "path": "churumenu-fabric-client-0.1.45.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b77abf8ade5e231dd38bacec2a5c11f6075e3e7c/files/mods/churumenu-fabric-client-0.1.45.jar"
           }
         },
         {
