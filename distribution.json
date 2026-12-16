@@ -244,14 +244,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridcodi-fabric-client-0.1.26:1.0.0@jar",
-          "name": "hybridcodi-fabric-client-0.1.26",
+          "id": "churworld.mods:hybridcodi-fabric-client-0.1.27:1.0.0@jar",
+          "name": "hybridcodi-fabric-client-0.1.27",
           "type": "FabricMod",
           "artifact": {
-            "size": 10772097,
-            "MD5": "e4309847623fecd2cca357cbe4de4dcc",
-            "path": "hybridcodi-fabric-client-0.1.26.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/hybridcodi-fabric-client-0.1.26.jar"
+            "size": 11247401,
+            "MD5": "c98786466e3b63de93e9ebf69d219a38",
+            "path": "hybridcodi-fabric-client-0.1.27.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/6a03d8bc1d4a7a1a8bec175441b36af9626681ff/files/mods/hybridcodi-fabric-client-0.1.27.jar"
           }
         },
         {
