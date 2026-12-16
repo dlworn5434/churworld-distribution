@@ -803,17 +803,17 @@
           }
         },
         {
-          "id": "churworld.mods:churuspawn-client-1.8.28:1.0.0@jar",
-          "name": "churuspawn-client-1.8.28",
+          "id": "churworld.mods:churuspawn-client-1.8.29:1.0.0@jar",
+          "name": "churuspawn-client-1.8.29",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuspawn-client-1.8.28.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f6a8cf660cdfbd1861cacf3bd8c5a7d81f6b4b40/files/mods/churuspawn-client-1.8.28.jar",
-            "size": 6006085,
-            "MD5": "c5a85c0f30bfef506bcb16a46712fe8e"
+            "path": "churuspawn-client-1.8.29.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ff0bf289a7a9ede36264ece5644526861e510d21/files/mods/churuspawn-client-1.8.29.jar",
+            "size": 8895326,
+            "MD5": "26692965ab3d2ef8a984595902daefcd"
           }
         },
         {
