@@ -831,17 +831,17 @@
           }
         },
         {
-          "id": "churworld.mods:churuskyfield-0.2.0:1.0.0@jar",
-          "name": "churuskyfield-0.2.0",
+          "id": "churworld.mods:churuskyfield-0.2.1:1.0.0@jar",
+          "name": "churuskyfield-0.2.1",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuskyfield-0.2.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/64177f5edbf6dfceefb2bbee77638890bd0af504/files/mods/churuskyfield-0.2.0.jar",
-            "size": 1854233,
-            "MD5": "e871fe17be4e1ebddfad9ae07dcaf235"
+            "path": "churuskyfield-0.2.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/9eef260d9729c879ca5587e35904a61773a6fdcc/files/mods/churuskyfield-0.2.1.jar",
+            "size": 1859895,
+            "MD5": "39e3768185e0dc59e5e7ffbfeea00df9"
           }
         },
         {
