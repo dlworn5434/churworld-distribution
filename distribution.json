@@ -792,31 +792,31 @@
           }
         },
         {
-          "id": "churworld.mods:churuspawn-client-1.8.38:1.0.0@jar",
-          "name": "churuspawn-client-1.8.38",
+          "id": "churworld.mods:churuspawn-client-1.8.39:1.0.0@jar",
+          "name": "churuspawn-client-1.8.39",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuspawn-client-1.8.38.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/56101b52b4b202bb448a05a4f8b4541bd357058a/files/mods/churuspawn-client-1.8.38.jar",
-            "size": 20638701,
-            "MD5": "23a998cbfcfaf0f7812a09a23b88e7b3"
+            "path": "churuspawn-client-1.8.39.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0ad6367e1c41757d3aae783941609d1a17a23708/files/mods/churuspawn-client-1.8.39.jar",
+            "size": 21770595,
+            "MD5": "00ddd711e7cd136916c2e467e08ea8e9"
           }
         },
         {
-          "id": "churworld.mods:churu-emotes-client-0.1.20:1.0.0@jar",
-          "name": "churu-emotes-client-0.1.20",
+          "id": "churworld.mods:churu-emotes-client-0.1.21:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.21",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-emotes-client-0.1.20.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c94ff067424239377b25b97555c972acf0b4561e/files/mods/churu-emotes-client-0.1.20.jar",
-            "size": 2318786,
-            "MD5": "bcca0cdfe7851b7440eac922dfd0ffb8"
+            "path": "churu-emotes-client-0.1.21.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0ad6367e1c41757d3aae783941609d1a17a23708/files/mods/churu-emotes-client-0.1.21.jar",
+            "size": 2318875,
+            "MD5": "6e6bb39bfedd59071af4d008cfe51493"
           }
         },
         {
@@ -848,17 +848,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-riding-client-0.1.3:1.0.0@jar",
-          "name": "churu-riding-client-0.1.3",
+          "id": "churworld.mods:churu-riding-client-0.1.4:1.0.0@jar",
+          "name": "churu-riding-client-0.1.4",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-riding-client-0.1.3.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0191a788efc590c0a30d3a007924e3be746ea3cd/files/mods/churu-riding-client-0.1.3.jar",
-            "size": 522534,
-            "MD5": "c755b84f3024ead4f500620b5340c3ba"
+            "path": "churu-riding-client-0.1.4.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0ad6367e1c41757d3aae783941609d1a17a23708/files/mods/churu-riding-client-0.1.4.jar",
+            "size": 522960,
+            "MD5": "576972166840afd4cff4e050f7e3ba26"
           }
         },
         {
