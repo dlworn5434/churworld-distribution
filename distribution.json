@@ -211,17 +211,6 @@
           }
         },
         {
-          "id": "churworld.mods:emotecraft-fabric-for-mc1.21.4-2.5.8:1.0.0@jar",
-          "name": "emotecraft-fabric-for-mc1.21.4-2.5.8",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1259819,
-            "MD5": "ecbcffd1aa9d83847e00da62fc45d9b3",
-            "path": "emotecraft-fabric-for-MC1.21.4-2.5.8.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/main/files/mods/emotecraft-fabric-for-MC1.21.4-2.5.8.jar"
-          }
-        },
-        {
           "id": "churworld.mods:fabric-api-0.119.4-1.21.4:1.0.0@jar",
           "name": "fabric-api-0.119.4-1.21.4",
           "type": "FabricMod",
@@ -817,17 +806,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-emotes-client-0.1.19:1.0.0@jar",
-          "name": "churu-emotes-client-0.1.19",
+          "id": "churworld.mods:churu-emotes-client-0.1.20:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.20",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-emotes-client-0.1.19.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churu-emotes-client-0.1.19.jar",
-            "size": 2138566,
-            "MD5": "13b0535cec8ec6bfeee1f640ee3060ef"
+            "path": "churu-emotes-client-0.1.20.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c94ff067424239377b25b97555c972acf0b4561e/files/mods/churu-emotes-client-0.1.20.jar",
+            "size": 2318786,
+            "MD5": "bcca0cdfe7851b7440eac922dfd0ffb8"
           }
         },
         {
