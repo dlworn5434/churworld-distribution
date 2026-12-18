@@ -156,25 +156,25 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.56:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.56",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.57:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.57",
           "type": "FabricMod",
           "artifact": {
-            "size": 18689088,
-            "MD5": "39239dbcab3c8528f0a12b6ac7603234",
-            "path": "churumenu-fabric-client-0.1.56.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churumenu-fabric-client-0.1.56.jar"
+            "size": 18817237,
+            "MD5": "d02204c9afd615a9c23978bccc0ef5bc",
+            "path": "churumenu-fabric-client-0.1.57.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/56fe3083ffe0fbd3bfe429a81deaba5ef60636f3/files/mods/churumenu-fabric-client-0.1.57.jar"
           }
         },
         {
-          "id": "churworld.mods:churunyangi-fabric-client-0.1.42:1.0.0@jar",
-          "name": "churunyangi-fabric-client-0.1.42",
+          "id": "churworld.mods:churunyangi-fabric-client-0.1.43:1.0.0@jar",
+          "name": "churunyangi-fabric-client-0.1.43",
           "type": "FabricMod",
           "artifact": {
-            "size": 5186532,
-            "MD5": "4271c14571a26475fbe48a07aba4094f",
-            "path": "churunyangi-fabric-client-0.1.42.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/d4f109905e0e2784de1fd92e92015ba494b0bcf5/files/mods/churunyangi-fabric-client-0.1.42.jar"
+            "size": 5186502,
+            "MD5": "078bc9f9e62f13630b19ebcdc8c63841",
+            "path": "churunyangi-fabric-client-0.1.43.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/56fe3083ffe0fbd3bfe429a81deaba5ef60636f3/files/mods/churunyangi-fabric-client-0.1.43.jar"
           }
         },
         {
