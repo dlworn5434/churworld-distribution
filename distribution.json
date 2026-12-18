@@ -156,14 +156,14 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.55:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.55",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.56:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.56",
           "type": "FabricMod",
           "artifact": {
-            "size": 18590250,
-            "MD5": "4fef1b0fcb7005baf1051631a2d871c7",
-            "path": "churumenu-fabric-client-0.1.55.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f8195f4e116d1b64540376f375fd4c14275cf51a/files/mods/churumenu-fabric-client-0.1.55.jar"
+            "size": 18689088,
+            "MD5": "39239dbcab3c8528f0a12b6ac7603234",
+            "path": "churumenu-fabric-client-0.1.56.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churumenu-fabric-client-0.1.56.jar"
           }
         },
         {
@@ -708,17 +708,17 @@
           }
         },
         {
-          "id": "churworld.mods:churharbor-client-0.2.46:1.0.0@jar",
-          "name": "churharbor-client-0.2.46",
+          "id": "churworld.mods:churharbor-client-0.2.47:1.0.0@jar",
+          "name": "churharbor-client-0.2.47",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churharbor-client-0.2.46.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/df8d3781589ee95d93cecd0c8614f4740d36b815/files/mods/churharbor-client-0.2.46.jar",
-            "size": 7988945,
-            "MD5": "01587b49724f37c1d110c64768ed3e6a"
+            "path": "churharbor-client-0.2.47.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churharbor-client-0.2.47.jar",
+            "size": 8099528,
+            "MD5": "fb24d93c1ff7016af49b80da57fcaf60"
           }
         },
         {
@@ -803,31 +803,31 @@
           }
         },
         {
-          "id": "churworld.mods:churuspawn-client-1.8.35:1.0.0@jar",
-          "name": "churuspawn-client-1.8.35",
+          "id": "churworld.mods:churuspawn-client-1.8.36:1.0.0@jar",
+          "name": "churuspawn-client-1.8.36",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churuspawn-client-1.8.35.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/43cdefed03441e3d8dbc6c54b63c2f933d49dd73/files/mods/churuspawn-client-1.8.35.jar",
-            "size": 18999756,
-            "MD5": "f083281c3d58f072a6eda90880865e74"
+            "path": "churuspawn-client-1.8.36.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churuspawn-client-1.8.36.jar",
+            "size": 20038564,
+            "MD5": "045dfd53b65f6ad28a9abf3141196470"
           }
         },
         {
-          "id": "churworld.mods:churu-emotes-client-0.1.17:1.0.0@jar",
-          "name": "churu-emotes-client-0.1.17",
+          "id": "churworld.mods:churu-emotes-client-0.1.19:1.0.0@jar",
+          "name": "churu-emotes-client-0.1.19",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-emotes-client-0.1.17.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ee11e7e2e18430235cd8b373df85c1e3f308cd43/files/mods/churu-emotes-client-0.1.17.jar",
-            "size": 1750411,
-            "MD5": "4104be99999236c306e268fee24740f6"
+            "path": "churu-emotes-client-0.1.19.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e396c3b42c4aa8a20a335b9191fa2c1f99dae894/files/mods/churu-emotes-client-0.1.19.jar",
+            "size": 2138566,
+            "MD5": "13b0535cec8ec6bfeee1f640ee3060ef"
           }
         },
         {
