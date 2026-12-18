@@ -288,14 +288,14 @@
           }
         },
         {
-          "id": "churworld.mods:lifecore-fishing-client-0.2.68:1.0.0@jar",
-          "name": "lifecore-fishing-client-0.2.68",
+          "id": "churworld.mods:lifecore-fishing-client-0.2.69:1.0.0@jar",
+          "name": "lifecore-fishing-client-0.2.69",
           "type": "FabricMod",
           "artifact": {
-            "size": 26909487,
-            "MD5": "14da771b88fcc99d60be568ab0390219",
-            "path": "lifecore-fishing-client-0.2.68.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/cbd6cf18cd6879b3b555f6f813ae196311eb90f3/files/mods/lifecore-fishing-client-0.2.68.jar"
+            "size": 26939377,
+            "MD5": "3e44c84f66c61e1a81251e1a6697bee4",
+            "path": "lifecore-fishing-client-0.2.69.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/7d60836d8754950f32fb9dbabc9a26cff60f7c49/files/mods/lifecore-fishing-client-0.2.69.jar"
           }
         },
         {
