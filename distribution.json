@@ -834,17 +834,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-music-client-1.1.0:1.0.0@jar",
-          "name": "churu-music-client-1.1.0",
+          "id": "churworld.mods:churu-music-client-1.2.0:1.0.0@jar",
+          "name": "churu-music-client-1.2.0",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-music-client-1.1.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/c6acc21c6dab01dbe79b9d870b08094d5c9632a2/files/mods/churu-music-client-1.1.0.jar",
-            "size": 22447628,
-            "MD5": "7e736a251e948f3a5dace2ed7b42aa3d"
+            "path": "churu-music-client-1.2.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/9fa2edf5e33fc7c4120b5ed28bea810074a83d79/files/mods/churu-music-client-1.2.0.jar",
+            "size": 34815332,
+            "MD5": "425dfe61c3b42ebb46165a095d82c0ac"
           }
         },
         {
