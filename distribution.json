@@ -725,17 +725,17 @@
           }
         },
         {
-          "id": "churworld.mods:churusquad-client-1.18.0:1.0.0@jar",
-          "name": "churusquad-client-1.18.0",
+          "id": "churworld.mods:churusquad-client-1.18.1:1.0.0@jar",
+          "name": "churusquad-client-1.18.1",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churusquad-client-1.18.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0253e72f6eb6dda5c4598e40833cd8c7c146ec69/files/mods/churusquad-client-1.18.0.jar",
-            "size": 15339237,
-            "MD5": "2e7ae2036bddaf61e200a7f210b6715c"
+            "path": "churusquad-client-1.18.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8ae98faaa2583cc3ee3882427e2ad570cc6bb466/files/mods/churusquad-client-1.18.1.jar",
+            "size": 15340267,
+            "MD5": "7488f0fdb22580d43c7a6483b3b6c16c"
           }
         },
         {
