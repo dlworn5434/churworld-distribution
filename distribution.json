@@ -929,14 +929,14 @@
           }
         },
         {
-          "id": "churworld.mods:churulobby-1.0.2:1.0.0@jar",
-          "name": "churulobby-1.0.2",
+          "id": "churworld.mods:churulobby-1.0.3:1.0.0@jar",
+          "name": "churulobby-1.0.3",
           "type": "FabricMod",
           "artifact": {
-            "path": "churulobby-1.0.2.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/d9b72bf94220032b886abe3033fc7eafd42b8b85/files/mods/churulobby-1.0.2.jar",
-            "size": 3966441,
-            "MD5": "e931288e2a06d2cfdd5b17df98d6006b"
+            "path": "churulobby-1.0.3.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b5aef3b512f2f7fe477839cf535fcb8ffe8474fe/files/mods/churulobby-1.0.3.jar",
+            "size": 3980148,
+            "MD5": "da163390902877f84e6d719adbe20a9f"
           }
         }
       ]
