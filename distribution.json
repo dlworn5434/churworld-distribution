@@ -299,14 +299,14 @@
           }
         },
         {
-          "id": "churworld.mods:lifetower-fabric-client-0.4.77:1.0.0@jar",
-          "name": "lifetower-fabric-client-0.4.77",
+          "id": "churworld.mods:lifetower-fabric-client-0.4.78:1.0.0@jar",
+          "name": "lifetower-fabric-client-0.4.78",
           "type": "FabricMod",
           "artifact": {
-            "size": 27295796,
-            "MD5": "9ae75fc5383ea8659321aa671cfd3f4c",
-            "path": "lifetower-fabric-client-0.4.77.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e5ee50c52a1c16ee4e78b9ce966f122ce935227c/files/mods/lifetower-fabric-client-0.4.77.jar"
+            "size": 34300480,
+            "MD5": "236bc36473854ba56a306457938bd128",
+            "path": "lifetower-fabric-client-0.4.78.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/3e6cb120ac5c193513992925310e7936c0aa6cc3/files/mods/lifetower-fabric-client-0.4.78.jar"
           }
         },
         {
