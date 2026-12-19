@@ -686,14 +686,14 @@
           }
         },
         {
-          "id": "churworld.mods:churmarble-fabric-client-0.6.24:1.0.0@jar",
-          "name": "churmarble-fabric-client-0.6.24",
+          "id": "churworld.mods:churmarble-fabric-client-0.6.26:1.0.0@jar",
+          "name": "churmarble-fabric-client-0.6.26",
           "type": "FabricMod",
           "artifact": {
-            "path": "churmarble-fabric-client-0.6.24.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churmarble-fabric-client-0.6.24.jar",
-            "size": 25638757,
-            "MD5": "400795304beac450b2089607b1e2986f"
+            "path": "churmarble-fabric-client-0.6.26.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/a07ab57529933782de333236640282b7378d4cf0/files/mods/churmarble-fabric-client-0.6.26.jar",
+            "size": 26198439,
+            "MD5": "1e4409201ea79cea25de09a7c30f3a38"
           }
         },
         {
