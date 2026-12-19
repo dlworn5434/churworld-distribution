@@ -167,14 +167,14 @@
           }
         },
         {
-          "id": "churworld.mods:churunyangi-fabric-client-0.1.44:1.0.0@jar",
-          "name": "churunyangi-fabric-client-0.1.44",
+          "id": "churworld.mods:churunyangi-fabric-client-0.1.45:1.0.0@jar",
+          "name": "churunyangi-fabric-client-0.1.45",
           "type": "FabricMod",
           "artifact": {
-            "size": 5188012,
-            "MD5": "1c387394ae15abea02f50cc0d4206746",
-            "path": "churunyangi-fabric-client-0.1.44.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/432ba18c28bbfd1e48fd7af98a01a4546fc0c820/files/mods/churunyangi-fabric-client-0.1.44.jar"
+            "size": 5189590,
+            "MD5": "dfaf6d6e89bd2073a261e024270d74e6",
+            "path": "churunyangi-fabric-client-0.1.45.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/375c638bd32dc227f73be03c076673c2bec7114f/files/mods/churunyangi-fabric-client-0.1.45.jar"
           }
         },
         {
