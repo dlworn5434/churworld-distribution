@@ -156,14 +156,14 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.61:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.61",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.62:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.62",
           "type": "FabricMod",
           "artifact": {
-            "size": 22717847,
-            "MD5": "b7434ee60bfd5edc0f0b186395dfc4ee",
-            "path": "churumenu-fabric-client-0.1.61.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8fa2fa2eb9a88c922e846382e4b828e3bfcd6212/files/mods/churumenu-fabric-client-0.1.61.jar"
+            "size": 22837543,
+            "MD5": "20bc2fe6b4326450ee1f2f63860db3f1",
+            "path": "churumenu-fabric-client-0.1.62.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/42dfb3cf83dcc74d6594278c6939c36ca23ef797/files/mods/churumenu-fabric-client-0.1.62.jar"
           }
         },
         {
@@ -929,14 +929,14 @@
           }
         },
         {
-          "id": "churworld.mods:churulobby-1.0.4:1.0.0@jar",
-          "name": "churulobby-1.0.4",
+          "id": "churworld.mods:churulobby-1.0.5:1.0.0@jar",
+          "name": "churulobby-1.0.5",
           "type": "FabricMod",
           "artifact": {
-            "path": "churulobby-1.0.4.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/7f4a65d1d68e63dca56f4d933b56832fe732fc85/files/mods/churulobby-1.0.4.jar",
-            "size": 5340325,
-            "MD5": "a5cc266eae7d59ff16652619755d9bdd"
+            "path": "churulobby-1.0.5.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/42dfb3cf83dcc74d6594278c6939c36ca23ef797/files/mods/churulobby-1.0.5.jar",
+            "size": 5356272,
+            "MD5": "3058457bfe28e356cee8152d00a840af"
           }
         }
       ]
