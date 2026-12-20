@@ -672,17 +672,17 @@
           }
         },
         {
-          "id": "churworld.mods:churguard-0.1.11:1.0.0@jar",
-          "name": "churguard-0.1.11",
+          "id": "churworld.mods:churguard-0.1.12:1.0.0@jar",
+          "name": "churguard-0.1.12",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churguard-0.1.11.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churguard-0.1.11.jar",
-            "size": 97628,
-            "MD5": "b3a5074160f67a8dba0dc1453048d2d0"
+            "path": "churguard-0.1.12.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/5fbdeaa57bf7770040513a5290666d5426ff1e34/files/mods/churguard-0.1.12.jar",
+            "size": 102442,
+            "MD5": "29c44e26f907146da2579cd78c459733"
           }
         },
         {
