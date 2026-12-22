@@ -145,17 +145,6 @@
           }
         },
         {
-          "id": "churworld.mods:churuechoes-fabric-client-0.46.0:1.0.0@jar",
-          "name": "churuechoes-fabric-client-0.46.0",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 4377664,
-            "MD5": "a1e4cb80b2367e307d00d1e7988c4583",
-            "path": "churuechoes-fabric-client-0.46.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/main/files/mods/churuechoes-fabric-client-0.46.0.jar"
-          }
-        },
-        {
           "id": "churworld.mods:churumenu-fabric-client-0.1.64:1.0.0@jar",
           "name": "churumenu-fabric-client-0.1.64",
           "type": "FabricMod",
