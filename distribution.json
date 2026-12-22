@@ -255,14 +255,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridhud-fabric-client-1.2.39:1.0.0@jar",
-          "name": "hybridhud-fabric-client-1.2.39",
+          "id": "churworld.mods:hybridhud-fabric-client-1.2.40:1.0.0@jar",
+          "name": "hybridhud-fabric-client-1.2.40",
           "type": "FabricMod",
           "artifact": {
-            "size": 928975,
-            "MD5": "5125bec837d21f7c99eedb9df154265c",
-            "path": "hybridhud-fabric-client-1.2.39.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/4748467f5edbc18ade34f82af03a28e4576fc571/files/mods/hybridhud-fabric-client-1.2.39.jar"
+            "size": 1038403,
+            "MD5": "4532bda9c48fc240f8622c198017a190",
+            "path": "hybridhud-fabric-client-1.2.40.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/228b9e7c531d6a15c8f6457d70aef12a6144c09b/files/mods/hybridhud-fabric-client-1.2.40.jar"
           }
         },
         {
