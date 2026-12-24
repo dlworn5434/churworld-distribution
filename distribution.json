@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.30.0:1.0.0@jar",
-          "name": "hybridevents-fabric-0.30.0",
+          "id": "churworld.mods:hybridevents-fabric-0.31.0:1.0.0@jar",
+          "name": "hybridevents-fabric-0.31.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 18852276,
-            "MD5": "7c6762c18193820bdf32722306aa0088",
-            "path": "hybridevents-fabric-0.30.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/4799ab7181a39d7e14b4fe5c20377b60bb4ef370/files/mods/hybridevents-fabric-0.30.0.jar"
+            "size": 32803648,
+            "MD5": "cd054ca87f3adac8adb85f4bfd3168ca",
+            "path": "hybridevents-fabric-0.31.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/hybridevents-fabric-0.31.0.jar"
           }
         },
         {
@@ -926,6 +926,39 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/42dfb3cf83dcc74d6594278c6939c36ca23ef797/files/mods/churulobby-1.0.5.jar",
             "size": 5356272,
             "MD5": "3058457bfe28e356cee8152d00a840af"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-winter-kart-1.0.0:1.0.0@jar",
+          "name": "churu-winter-kart-1.0.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churu-winter-kart-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/churu-winter-kart-1.0.0.jar",
+            "size": 19528113,
+            "MD5": "b982da6404f1db900462c85704d5c54e"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-winter-santa-1.0.0:1.0.0@jar",
+          "name": "churu-winter-santa-1.0.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churu-winter-santa-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/churu-winter-santa-1.0.0.jar",
+            "size": 20372020,
+            "MD5": "9e9afba04858054e5cc185af2e2669fc"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-winter-train-1.0.0:1.0.0@jar",
+          "name": "churu-winter-train-1.0.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churu-winter-train-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/churu-winter-train-1.0.0.jar",
+            "size": 31777042,
+            "MD5": "972c78f73bbece55a737c1fa095ece51"
           }
         }
       ]
