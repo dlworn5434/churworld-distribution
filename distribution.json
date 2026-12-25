@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.31.0:1.0.0@jar",
-          "name": "hybridevents-fabric-0.31.0",
+          "id": "churworld.mods:hybridevents-fabric-0.31.1:1.0.0@jar",
+          "name": "hybridevents-fabric-0.31.1",
           "type": "FabricMod",
           "artifact": {
-            "size": 32803648,
-            "MD5": "cd054ca87f3adac8adb85f4bfd3168ca",
-            "path": "hybridevents-fabric-0.31.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/hybridevents-fabric-0.31.0.jar"
+            "size": 32808634,
+            "MD5": "d40d6737423d996e2cee75585af95e1b",
+            "path": "hybridevents-fabric-0.31.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/6a3ae303cfe1e3cf3473c467aa8a80ba3f51fc60/files/mods/hybridevents-fabric-0.31.1.jar"
           }
         },
         {
