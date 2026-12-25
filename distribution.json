@@ -728,17 +728,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-instruments-client-0.1.15:1.0.0@jar",
-          "name": "churu-instruments-client-0.1.15",
+          "id": "churworld.mods:churu-instruments-client-0.1.16:1.0.0@jar",
+          "name": "churu-instruments-client-0.1.16",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-instruments-client-0.1.15.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/a49651ea9ad9f45da67f65ceb89ba6bde69ff551/files/mods/churu-instruments-client-0.1.15.jar",
-            "size": 510874,
-            "MD5": "8ea24da91dde61e4aae25fe11428e16d"
+            "path": "churu-instruments-client-0.1.16.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ba96bd8ebd9c2477039196241832bbaa43fbd174/files/mods/churu-instruments-client-0.1.16.jar",
+            "size": 27540112,
+            "MD5": "a868ba7b5cf48530e055bf05352d0ba7"
           }
         },
         {
@@ -890,17 +890,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-instrument-bank-1.0.0:1.0.0@jar",
-          "name": "churu-instrument-bank-1.0.0",
+          "id": "churworld.mods:churu-instrument-bank-1.1.0:1.0.0@jar",
+          "name": "churu-instrument-bank-1.1.0",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-instrument-bank-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churu-instrument-bank-1.0.0.jar",
-            "size": 33544648,
-            "MD5": "c40f1aee378a1879bfeb3f3367f1a67b"
+            "path": "churu-instrument-bank-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ba96bd8ebd9c2477039196241832bbaa43fbd174/files/mods/churu-instrument-bank-1.1.0.jar",
+            "size": 39241521,
+            "MD5": "24c09c05486b9f3e3f4197012fe20a96"
           }
         },
         {
