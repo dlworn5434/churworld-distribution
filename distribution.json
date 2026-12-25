@@ -145,14 +145,14 @@
           }
         },
         {
-          "id": "churworld.mods:churumenu-fabric-client-0.1.67:1.0.0@jar",
-          "name": "churumenu-fabric-client-0.1.67",
+          "id": "churworld.mods:churumenu-fabric-client-0.1.68:1.0.0@jar",
+          "name": "churumenu-fabric-client-0.1.68",
           "type": "FabricMod",
           "artifact": {
-            "size": 25320868,
-            "MD5": "5efeb7821cd7eacfc93a0eef812ef4b2",
-            "path": "churumenu-fabric-client-0.1.67.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/950b0c5dee96ca842c01947fd2720a2cdd62010d/files/mods/churumenu-fabric-client-0.1.67.jar"
+            "size": 25412640,
+            "MD5": "8970118eae2e67661027d3fde25ffa83",
+            "path": "churumenu-fabric-client-0.1.68.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/dc17457baba2974917db3aebefb05f22934f7492/files/mods/churumenu-fabric-client-0.1.68.jar"
           }
         },
         {
@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.31.1:1.0.0@jar",
-          "name": "hybridevents-fabric-0.31.1",
+          "id": "churworld.mods:hybridevents-fabric-0.31.2:1.0.0@jar",
+          "name": "hybridevents-fabric-0.31.2",
           "type": "FabricMod",
           "artifact": {
-            "size": 32808634,
-            "MD5": "d40d6737423d996e2cee75585af95e1b",
-            "path": "hybridevents-fabric-0.31.1.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/6a3ae303cfe1e3cf3473c467aa8a80ba3f51fc60/files/mods/hybridevents-fabric-0.31.1.jar"
+            "size": 32820233,
+            "MD5": "65345c37bfd5027e184af41690fa0c68",
+            "path": "hybridevents-fabric-0.31.2.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/dc17457baba2974917db3aebefb05f22934f7492/files/mods/hybridevents-fabric-0.31.2.jar"
           }
         },
         {
@@ -837,17 +837,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-riding-client-0.1.20:1.0.0@jar",
-          "name": "churu-riding-client-0.1.20",
+          "id": "churworld.mods:churu-riding-client-0.1.21:1.0.0@jar",
+          "name": "churu-riding-client-0.1.21",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-riding-client-0.1.20.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/4ce862d63ab61e8bd85649ba3d4ebfd30ac36f55/files/mods/churu-riding-client-0.1.20.jar",
-            "size": 1192378,
-            "MD5": "b096e45b312499965ad839b813026426"
+            "path": "churu-riding-client-0.1.21.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/dc17457baba2974917db3aebefb05f22934f7492/files/mods/churu-riding-client-0.1.21.jar",
+            "size": 1629440,
+            "MD5": "6b2935f2fb339fcba46def1338a0f75d"
           }
         },
         {
