@@ -960,6 +960,20 @@
             "size": 31777042,
             "MD5": "972c78f73bbece55a737c1fa095ece51"
           }
+        },
+        {
+          "id": "churworld.mods:churu_paint-0.1.0-preview.2:1.0.0@jar",
+          "name": "churu_paint-0.1.0-preview.2",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu_paint-0.1.0-preview.2.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/53483443aa6be1c436fd0073776601954eb189b2/files/mods/churu_paint-0.1.0-preview.2.jar",
+            "size": 231690,
+            "MD5": "7ec762d121503c095139580fa6f90b87"
+          }
         }
       ]
     }
