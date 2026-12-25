@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.31.4:1.0.0@jar",
-          "name": "hybridevents-fabric-0.31.4",
+          "id": "churworld.mods:hybridevents-fabric-0.31.5:1.0.0@jar",
+          "name": "hybridevents-fabric-0.31.5",
           "type": "FabricMod",
           "artifact": {
-            "size": 34793119,
-            "MD5": "488af1183208c994c7bf46f100c7346f",
-            "path": "hybridevents-fabric-0.31.4.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/4f245a4694d0204650094134ca2bc4e070bd3eea/files/mods/hybridevents-fabric-0.31.4.jar"
+            "size": 35332836,
+            "MD5": "b786f3171c03b6caffe087c300520ac6",
+            "path": "hybridevents-fabric-0.31.5.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/71cf610e8a8c8f3f6b1daffdc334936d7c2d5197/files/mods/hybridevents-fabric-0.31.5.jar"
           }
         },
         {
@@ -837,17 +837,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-riding-client-0.1.21:1.0.0@jar",
-          "name": "churu-riding-client-0.1.21",
+          "id": "churworld.mods:churu-riding-client-0.1.22:1.0.0@jar",
+          "name": "churu-riding-client-0.1.22",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-riding-client-0.1.21.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/dc17457baba2974917db3aebefb05f22934f7492/files/mods/churu-riding-client-0.1.21.jar",
-            "size": 1629440,
-            "MD5": "6b2935f2fb339fcba46def1338a0f75d"
+            "path": "churu-riding-client-0.1.22.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/71cf610e8a8c8f3f6b1daffdc334936d7c2d5197/files/mods/churu-riding-client-0.1.22.jar",
+            "size": 1517055,
+            "MD5": "6858d942da4bd0627515143da8ac3e35"
           }
         },
         {
