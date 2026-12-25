@@ -728,17 +728,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-instruments-client-0.1.16:1.0.0@jar",
-          "name": "churu-instruments-client-0.1.16",
+          "id": "churworld.mods:churu-instruments-client-0.1.17:1.0.0@jar",
+          "name": "churu-instruments-client-0.1.17",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-instruments-client-0.1.16.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ba96bd8ebd9c2477039196241832bbaa43fbd174/files/mods/churu-instruments-client-0.1.16.jar",
-            "size": 27540112,
-            "MD5": "a868ba7b5cf48530e055bf05352d0ba7"
+            "path": "churu-instruments-client-0.1.17.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/46d65d35f4ecc5dd808b8597dd6c0262fb4c88fc/files/mods/churu-instruments-client-0.1.17.jar",
+            "size": 27701728,
+            "MD5": "5855799ed2117c16b87a0b79e8cd76f0"
           }
         },
         {
