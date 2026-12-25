@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.31.5:1.0.0@jar",
-          "name": "hybridevents-fabric-0.31.5",
+          "id": "churworld.mods:hybridevents-fabric-0.32.0:1.0.0@jar",
+          "name": "hybridevents-fabric-0.32.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 35332836,
-            "MD5": "b786f3171c03b6caffe087c300520ac6",
-            "path": "hybridevents-fabric-0.31.5.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/71cf610e8a8c8f3f6b1daffdc334936d7c2d5197/files/mods/hybridevents-fabric-0.31.5.jar"
+            "size": 35508578,
+            "MD5": "97b8460250e45473af1efdb569420b5a",
+            "path": "hybridevents-fabric-0.32.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/d0648762e7c5cab8668cd4b2a234edf7f9a5a773/files/mods/hybridevents-fabric-0.32.0.jar"
           }
         },
         {
@@ -929,14 +929,14 @@
           }
         },
         {
-          "id": "churworld.mods:churu-winter-kart-1.0.0:1.0.0@jar",
-          "name": "churu-winter-kart-1.0.0",
+          "id": "churworld.mods:churu-winter-kart-1.1.0:1.0.0@jar",
+          "name": "churu-winter-kart-1.1.0",
           "type": "FabricMod",
           "artifact": {
-            "path": "churu-winter-kart-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/fbb072a624ed08e54bcde53f47ee8f51776a0fb7/files/mods/churu-winter-kart-1.0.0.jar",
-            "size": 19528113,
-            "MD5": "b982da6404f1db900462c85704d5c54e"
+            "path": "churu-winter-kart-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/d0648762e7c5cab8668cd4b2a234edf7f9a5a773/files/mods/churu-winter-kart-1.1.0.jar",
+            "size": 25301100,
+            "MD5": "09021e8c68fde1028a4962f8b4ddea50"
           }
         },
         {
