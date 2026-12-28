@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.37.1:1.0.0@jar",
-          "name": "hybridevents-fabric-0.37.1",
+          "id": "churworld.mods:hybridevents-fabric-0.37.2:1.0.0@jar",
+          "name": "hybridevents-fabric-0.37.2",
           "type": "FabricMod",
           "artifact": {
-            "size": 38611938,
-            "MD5": "97b7cdc540742e159553cbc6786b7454",
-            "path": "hybridevents-fabric-0.37.1.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/9fc49f717cd48a5ff1e8252d20bd1a59f6a1a8b2/files/mods/hybridevents-fabric-0.37.1.jar"
+            "size": 38621609,
+            "MD5": "d7f78b9fdbafea94f351178ca90f8c6b",
+            "path": "hybridevents-fabric-0.37.2.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/07cbe2321a252af2dba18eff09520b0de03c6a6c/files/mods/hybridevents-fabric-0.37.2.jar"
           }
         },
         {
@@ -990,14 +990,14 @@
           }
         },
         {
-          "id": "churworld.mods:churu-winter-brawl-1.0.0:1.0.0@jar",
-          "name": "churu-winter-brawl-1.0.0",
+          "id": "churworld.mods:churu-winter-brawl-1.1.0:1.0.0@jar",
+          "name": "churu-winter-brawl-1.1.0",
           "type": "FabricMod",
           "artifact": {
-            "path": "churu-winter-brawl-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/76406018f45f16bd824271252704eee15b2c3d40/files/mods/churu-winter-brawl-1.0.0.jar",
-            "size": 595654,
-            "MD5": "1342ef4259cc0b5dbd70106cb6e08227"
+            "path": "churu-winter-brawl-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/07cbe2321a252af2dba18eff09520b0de03c6a6c/files/mods/churu-winter-brawl-1.1.0.jar",
+            "size": 4663473,
+            "MD5": "aa65190040446bc9de2020a1bd8c30ab"
           }
         }
       ]
