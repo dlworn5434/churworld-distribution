@@ -686,17 +686,17 @@
           }
         },
         {
-          "id": "churworld.mods:churharbor-client-0.2.64:1.0.0@jar",
-          "name": "churharbor-client-0.2.64",
+          "id": "churworld.mods:churharbor-client-0.2.65:1.0.0@jar",
+          "name": "churharbor-client-0.2.65",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churharbor-client-0.2.64.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/04726da1804d00e5b907cd566caba605363b5a59/files/mods/churharbor-client-0.2.64.jar",
-            "size": 17837759,
-            "MD5": "b4f9e7bdf4da2dd427d713b8a0114d5c"
+            "path": "churharbor-client-0.2.65.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8b1f25d5b3e5f6168da9eb4ed4a8f23775cb77a8/files/mods/churharbor-client-0.2.65.jar",
+            "size": 17843515,
+            "MD5": "397e9245d7742061bf7e240eaf769eb2"
           }
         },
         {
