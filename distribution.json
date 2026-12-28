@@ -233,14 +233,14 @@
           }
         },
         {
-          "id": "churworld.mods:hybridevents-fabric-0.32.4:1.0.0@jar",
-          "name": "hybridevents-fabric-0.32.4",
+          "id": "churworld.mods:hybridevents-fabric-0.36.1:1.0.0@jar",
+          "name": "hybridevents-fabric-0.36.1",
           "type": "FabricMod",
           "artifact": {
-            "size": 36902564,
-            "MD5": "23032c6638fdfe52ee8c14a2d846195b",
-            "path": "hybridevents-fabric-0.32.4.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f2d566b79388239655a75aa8f6eb83aae1cc374b/files/mods/hybridevents-fabric-0.32.4.jar"
+            "size": 38606149,
+            "MD5": "224e8e66d26c54af202c6bbedc7eb2fc",
+            "path": "hybridevents-fabric-0.36.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/76406018f45f16bd824271252704eee15b2c3d40/files/mods/hybridevents-fabric-0.36.1.jar"
           }
         },
         {
@@ -987,6 +987,17 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ab41678e1094b829ad54ebc4e8243c69c63a4e80/files/mods/churu-playlist-bank-1.0.0.jar",
             "size": 16622299,
             "MD5": "d9eb12fe24c2194d1d82d0a11b986624"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-winter-brawl-1.0.0:1.0.0@jar",
+          "name": "churu-winter-brawl-1.0.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churu-winter-brawl-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/76406018f45f16bd824271252704eee15b2c3d40/files/mods/churu-winter-brawl-1.0.0.jar",
+            "size": 595654,
+            "MD5": "1342ef4259cc0b5dbd70106cb6e08227"
           }
         }
       ]
