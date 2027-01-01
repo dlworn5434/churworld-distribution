@@ -37,6 +37,7 @@ jobs:
       - run: node node_modules/electron/install.js
       - run: node --test tools/tests/*.test.js
       - run: npm run test:auth
+      - run: node --test tests/session-probe.test.cjs
       - run: npm run test:security
       - run: npm run test:renderer-native
       - name: Verify browser login with the native renderer
