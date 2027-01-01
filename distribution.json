@@ -1012,14 +1012,14 @@
           }
         },
         {
-          "id": "churworld.mods:churuwilds-client-1.0.3:1.0.0@jar",
-          "name": "churuwilds-client-1.0.3",
+          "id": "churworld.mods:churuwilds-client-1.1.0:1.0.0@jar",
+          "name": "churuwilds-client-1.1.0",
           "type": "FabricMod",
           "artifact": {
-            "path": "churuwilds-client-1.0.3.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/0afb2fd98e63a708b5f27f825f3fb6bad8f4f40d/files/mods/churuwilds-client-1.0.3.jar",
-            "size": 15136331,
-            "MD5": "0c425eb3cceabdc2230f67dc425e5907"
+            "path": "churuwilds-client-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/13978174125190d1b41dd4dc0e8c6f39c3c168c1/files/mods/churuwilds-client-1.1.0.jar",
+            "size": 15571302,
+            "MD5": "8d536db423f613dc521971462c1a3bf5"
           }
         },
         {
