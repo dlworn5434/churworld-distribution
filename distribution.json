@@ -686,17 +686,17 @@
           }
         },
         {
-          "id": "churworld.mods:churharbor-client-0.2.65:1.0.0@jar",
-          "name": "churharbor-client-0.2.65",
+          "id": "churworld.mods:churharbor-client-0.2.66:1.0.0@jar",
+          "name": "churharbor-client-0.2.66",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churharbor-client-0.2.65.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8b1f25d5b3e5f6168da9eb4ed4a8f23775cb77a8/files/mods/churharbor-client-0.2.65.jar",
-            "size": 17843515,
-            "MD5": "397e9245d7742061bf7e240eaf769eb2"
+            "path": "churharbor-client-0.2.66.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b8472a371b12af718ade51c0d9b295eeae6b75f2/files/mods/churharbor-client-0.2.66.jar",
+            "size": 18032814,
+            "MD5": "f750ca89b6dc6bbf7c0755a3a747a9dc"
           }
         },
         {
@@ -998,6 +998,39 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/07cbe2321a252af2dba18eff09520b0de03c6a6c/files/mods/churu-winter-brawl-1.1.0.jar",
             "size": 4663473,
             "MD5": "aa65190040446bc9de2020a1bd8c30ab"
+          }
+        },
+        {
+          "id": "churworld.mods:ullim-deep-client-0.2.0:1.0.0@jar",
+          "name": "ullim-deep-client-0.2.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "ullim-deep-client-0.2.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b8472a371b12af718ade51c0d9b295eeae6b75f2/files/mods/ullim-deep-client-0.2.0.jar",
+            "size": 4681510,
+            "MD5": "b91c9bbe989ace56b5a919af605b6831"
+          }
+        },
+        {
+          "id": "churworld.mods:churuwilds-client-1.0.1:1.0.0@jar",
+          "name": "churuwilds-client-1.0.1",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churuwilds-client-1.0.1.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b8472a371b12af718ade51c0d9b295eeae6b75f2/files/mods/churuwilds-client-1.0.1.jar",
+            "size": 14726507,
+            "MD5": "25757746eca569f1c081b1093eb42380"
+          }
+        },
+        {
+          "id": "churworld.mods:churondam-client-1.1.0:1.0.0@jar",
+          "name": "churondam-client-1.1.0",
+          "type": "FabricMod",
+          "artifact": {
+            "path": "churondam-client-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/b8472a371b12af718ade51c0d9b295eeae6b75f2/files/mods/churondam-client-1.1.0.jar",
+            "size": 3601418,
+            "MD5": "18f9fc81eaf5cea3585d57a506b52666"
           }
         }
       ]
