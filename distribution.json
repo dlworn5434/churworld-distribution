@@ -134,14 +134,14 @@
           }
         },
         {
-          "id": "churworld.mods:churkeys-fabric-client-0.1.8-cream:1.0.0@jar",
-          "name": "churkeys-fabric-client-0.1.8-cream",
+          "id": "churworld.mods:churkeys-fabric-client-0.1.9-cream:1.0.0@jar",
+          "name": "churkeys-fabric-client-0.1.9-cream",
           "type": "FabricMod",
           "artifact": {
-            "size": 118122,
-            "MD5": "1b2be43ffd555a8b62e801425a2182a9",
-            "path": "churkeys-fabric-client-0.1.8-cream.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/74f9aef4c2ff52050aaca6fb647b120652363001/files/mods/churkeys-fabric-client-0.1.8-cream.jar"
+            "size": 119529,
+            "MD5": "c99bd80adba7e45b558c21b35341eb76",
+            "path": "churkeys-fabric-client-0.1.9-cream.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/e04af98538229b32e48e9071434d3b8bdfbfcab6/files/mods/churkeys-fabric-client-0.1.9-cream.jar"
           }
         },
         {
